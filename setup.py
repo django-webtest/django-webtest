@@ -4,7 +4,7 @@ import sys
 from setuptools import setup
 
 
-version = '1.9.16.dev0'
+version = '1.9.16'
 
 
 def _read(name):

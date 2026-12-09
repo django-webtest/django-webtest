@@ -5,7 +5,7 @@ CHANGES
 1.9.16 (unreleased)
 -------------------
 
-- Nothing changed yet.
+- Add py3.14 support
 
 
 1.9.15 (2026-10-10)

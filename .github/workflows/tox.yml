@@ -9,28 +9,18 @@ jobs:
 
     strategy:
       matrix:
-        python: ["3.9", "3.10", "3.11", "3.12"]
-        django: ["42", "50", "51", "52", "60", "61"]
+        python: ["3.12", "3.13", "3.14"]
+        django: ["42", "52", "61"]
         suffix: [std, clocale, postgres]
         exclude:
-          - python: "3.9"
-            django: "50"
-          - python: "3.9"
-            django: "51"
-          - python: "3.9"
-            django: "52"
-          - python: "3.9"
+          - python: "3.12"
             django: "60"
-          - python: "3.10"
-            django: "60"
-          - python: "3.11"
-            django: "60"
-          - python: "3.9"
+          - python: "3.12"
             django: "61"
-          - python: "3.10"
+          - python: "3.13"
             django: "61"
-          - python: "3.11"
-            django: "61"
+          - python: "3.14"
+            django: "42"
 
     services:
       postgres:
